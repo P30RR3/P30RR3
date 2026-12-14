@@ -1,12 +1,11 @@
 <div align="center">
 
-# 👋 ¡Hola! Soy [Tu Nombre] (`gg.haze`)
+# 👋 ¡Hola! Soy `gg.haze
 ### Full Stack & Backend Developer · TypeScript · Go · React · Cloud & Automation
 
 *Construyo sistemas web escalables, APIs de alto rendimiento, bots de automatización en tiempo real e integraciones con Inteligencia Artificial.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-Contactar-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-correo@ejemplo.com)
+[![Email](https://img.shields.io/badge/Email-Contactar-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hyncohynca@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-P30RR3-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/P30RR3)
 
 </div>
@@ -63,6 +62,5 @@ Soy desarrollador enfocado en construir productos completos de punta a punta (**
 
 ¿Buscas un desarrollador para tu equipo o proyecto? Hablemos:
 
-- 💼 **LinkedIn:** [linkedin.com/in/TU-LINKEDIN](https://linkedin.com/in/TU-LINKEDIN)
-- 📧 **Correo:** `tu-correo@ejemplo.com`
-- 💬 **Discord:** `gg.haze`
+- 📧 **Correo:** hyncohynca@gmail.com
+- 💬 **Discord:** .desenfocao_dv
